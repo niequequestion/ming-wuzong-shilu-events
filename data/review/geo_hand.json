@@ -1,0 +1,16 @@
+{
+ "說明": "地名考訂的人工補正（主控裁定），由 work/geo_rows.py 併入 rows_d.py、由 pipeline/gazetteer/build_seed.py 套用別名。rows：考訂員判為「非地名」而按本項目體例應著錄者——區域泛稱按 region 精度著錄（核心層的「兩廣」「湖廣」「韃靼」等即如此著錄），京師衙署按京城位置著錄；欄位同 data/review/geo_review/out_NN.json 的 rows。not_place_undo：從非地名清單撤回的名字（須與 rows 對應）。drop：撤銷考訂員著錄的坐標（泛稱而各地皆有者，如鄉賢祠），該名字保持未定位。alias_of：把名字掛成已有地名的別名（值為地名表的規範名）。",
+ "rows": [
+  {"name": "江南", "aliases": [], "type": "地區", "region": "南直隸", "prefecture": "", "modern": "蘇南、浙北一帶（明代江南財賦之區：應天、蘇、松、常、鎮、杭、嘉、湖）", "lng": 119.6, "lat": 31.2, "precision": "region", "confidence": "medium", "note": "「江南凶荒」「江南乃國家財賦之所出」之類泛稱，不指一府一縣；按區域著錄，只供大致定位"},
+  {"name": "南北直隸", "aliases": [], "type": "地區", "region": "南北兩直隸", "prefecture": "", "modern": "北直隸與南直隸（今京、津、冀與蘇、皖、滬）", "lng": 117.2, "lat": 35.6, "precision": "region", "confidence": "medium", "note": "南北兩京直隸地區的合稱；坐標取兩直隸之間的約略中點，只表示範圍"},
+  {"name": "淮揚", "aliases": [], "type": "地區", "region": "南直隸", "prefecture": "淮安府、揚州府", "modern": "江蘇淮安、揚州一帶（蘇北運河沿線）", "lng": 119.4, "lat": 33.4, "precision": "region", "confidence": "medium", "note": "淮安、揚州二府的合稱"},
+  {"name": "女直", "aliases": [], "type": "外族", "region": "女直", "prefecture": "", "modern": "東北女真諸部（松花江、黑龍江流域以東至海）", "lng": 128.3, "lat": 46.3, "precision": "region", "confidence": "medium", "note": "來貢的女真諸部，與核心層「建州」「海西」「韃靼」同例按外族區域著錄"},
+  {"name": "禮部", "aliases": [], "type": "衙署學校", "region": "北直隸", "prefecture": "順天府", "modern": "北京天安門與正陽門之間御街兩側千步廊舊址一帶（明代禮部衙署，已不存）", "lng": 116.392, "lat": 39.9025, "precision": "approx", "confidence": "medium", "note": "「賜諸進士宴于禮部」：明代中央衙署在承天門前御街兩側千步廊，確切門址無考"},
+  {"name": "海北", "aliases": ["海北提舉司", "海北鹽課提舉司"], "type": "鹽運司", "region": "廣東", "prefecture": "廉州府", "modern": "廣西合浦縣（明海北鹽課提舉司駐地）", "lng": 109.2, "lat": 21.66, "precision": "city", "confidence": "medium", "note": "「廣東、海北二提舉司」：海北鹽課提舉司，駐廉州府；按鹽運司治所著錄"},
+  {"name": "湖南", "aliases": [], "type": "地區", "region": "湖廣", "prefecture": "", "modern": "湖南省（明代湖廣布政司南部）", "lng": 111.6, "lat": 27.6, "precision": "region", "confidence": "medium", "note": "泛指洞庭湖以南的湖廣地方；按區域著錄"},
+  {"name": "西域", "aliases": [], "type": "地區", "region": "西域", "prefecture": "", "modern": "新疆及中亞東部一帶（明代泛指嘉峪關以西）", "lng": 82.0, "lat": 41.0, "precision": "region", "confidence": "low", "note": "入朝番僧所自來處的泛稱；只表示大致方位"}
+ ],
+ "not_place_undo": ["江南", "南北直隸", "淮揚", "女直", "禮部", "海北", "湖南", "西域"],
+ "drop": ["鄉賢祠"],
+ "alias_of": {"南畿": "直隸"}
+}

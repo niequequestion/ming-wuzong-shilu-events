@@ -1,0 +1,19 @@
+# ---- 本機與運行時產物 ----
+__pycache__/
+*.pyc
+.zcode/
+*.log
+
+# ---- 整理過程中的日誌、臨時輸出、備份（只保留 work/ 下的腳本與操作手冊）----
+work/*
+!work/*.py
+!work/*.ps1
+!work/ORCHESTRATION.md
+kp_dump.txt
+
+# ---- 從識典古籍抓取的原始網頁：不隨倉庫發布（可由 pipeline/s1_fetch.py 重新抓取；目錄文件 catalog_wz.json 保留）----
+data/raw/pages/
+
+# ---- 套用補標前的自動備份、中斷後留下的半成品：不是數據的一部分，可由程序重新生成 ----
+data/review/fixes/backup/
+data/extracted/_partial/

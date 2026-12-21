@@ -1,0 +1,18 @@
+import json, re, sys
+from pathlib import Path
+sys.stdout.reconfigure(encoding="utf-8")
+ROOT = Path(__file__).resolve().parent.parent
+want = {"WZ101-015","WZ140-037","WZ060-051","WZ038-026","WZ175-051"}
+res = []
+for line in (ROOT/"data"/"entries.jsonl").read_text(encoding="utf-8").splitlines():
+    x = json.loads(line)
+    if x["entry_id"] in want:
+        res.append(f"【{x['entry_id']}】{x['date'].get('era','')}{x['date'].get('era_year','')}年{x['date'].get('month','')}月{x['date'].get('day','')}日\n{x['text']}")
+pats = re.compile("高欽")
+for line in (ROOT/"data"/"entries.jsonl").read_text(encoding="utf-8").splitlines():
+    x = json.loads(line)
+    for m in pats.finditer(x["text"]):
+        s = max(0, m.start()-40); e = min(len(x["text"]), m.end()+40)
+        res.append(f"高欽|{x['entry_id']}|{x['text'][s:e]}")
+Path("work/conflate_ctx2_16.txt").write_text("\n\n".join(res), encoding="utf-8")
+print("ok")

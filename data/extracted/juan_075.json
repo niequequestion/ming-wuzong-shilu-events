@@ -1,0 +1,3359 @@
+{
+ "juan": 75,
+ "entries": {
+  "WZ075-001": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "財政經濟",
+     "subtype": "馬匹折銀",
+     "summary": "以北直隸、山東、河南民困於盜，今歲坐派馬匹准其一半折銀交納。",
+     "places": [
+      "北直隸",
+      "山東",
+      "河南"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-002": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "天文曆象",
+     "subtype": "流星天鳴",
+     "summary": "山東泰安州有流星現於空中，天鳴如雷。",
+     "places": [
+      "泰安州"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-003": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "起復兵備副使",
+     "summary": "起用原任貴州按察司副使毛科為山東副使，整飭徐州等處兵備；科先已罷廢，因都御史陶琰薦舉而得是命。",
+     "places": [
+      "徐州"
+     ],
+     "main": [
+      {
+       "name": "毛科",
+       "as": "科",
+       "title": "原任貴州按察司副使",
+       "action": "升"
+      }
+     ],
+     "other": [
+      {
+       "name": "陶琰",
+       "as": "陶琰",
+       "title": "都御史",
+       "action": "薦"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "retrospective"
+     ],
+     "time_note": "毛科先已罷廢，陶琰薦之而後有是命"
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "毛科",
+     "type": "文官",
+     "aliases": [
+      "科"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "原任貴州按察司副使，罷廢後以陶琰薦起為山東副使，整飭徐州等處兵備"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-004": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "宗室勳戚",
+     "subtype": "請旌世子孝行",
+     "summary": "楚府永安王奏楚世子榮㳦有孝行，請旌表以為宗室勸，詔表其坊曰彰孝。",
+     "places": [],
+     "main": [
+      {
+       "name": "永安王",
+       "as": "楚府永安王",
+       "title": "楚府永安王",
+       "action": "奏"
+      }
+     ],
+     "other": [
+      {
+       "name": "榮㳦",
+       "as": "楚世子榮㳦",
+       "title": "楚王世子",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "永安王",
+     "type": "宗室",
+     "aliases": [
+      "楚府永安王"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "楚府永安王，奏請旌表世子孝行"
+    },
+    {
+     "name": "榮㳦",
+     "type": "宗室",
+     "aliases": [
+      "楚世子榮㳦"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "楚王世子，以孝行受旌表，詔表其坊曰彰孝"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-005": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "工程營造",
+     "subtype": "裁革閘夫剝船",
+     "summary": "工部奏河道為沙淤、剝運不便，革慶豐、通流等閘新設閘夫及剝船。",
+     "places": [
+      "慶豐閘",
+      "通流閘"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [
+      "工部"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-006": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "蔭敘補廕",
+     "summary": "掌太常寺事禮部尚書田景賢先已廕子稷為國子生，稷卒，復請以次子穗補廕，許之。",
+     "places": [],
+     "main": [
+      {
+       "name": "田景賢",
+       "as": "田景賢",
+       "title": "掌太常寺事禮部尚書",
+       "action": "請"
+      },
+      {
+       "name": "田穗",
+       "as": "穗",
+       "title": "田景賢次子",
+       "action": "受"
+      }
+     ],
+     "other": [
+      {
+       "name": "田稷",
+       "as": "稷",
+       "title": "田景賢長子，先廕國子生",
+       "action": "卒"
+      }
+     ],
+     "institutions": [
+      "太常寺",
+      "禮部",
+      "國子監"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": "廕稷在前，稷卒後至是補廕"
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "田穗",
+     "type": "生員",
+     "aliases": [
+      "穗"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "田景賢次子，補廕國子生"
+    },
+    {
+     "name": "田稷",
+     "type": "生員",
+     "aliases": [
+      "稷"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "田景賢長子，先廕國子生，卒"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-007": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "宗室勳戚",
+     "subtype": "賜書",
+     "summary": "賜遼府長垣王恩鉀皇明祖訓、皇明典禮各一部，從其請。",
+     "places": [],
+     "main": [
+      {
+       "name": "恩鉀",
+       "as": "長垣王恩鉀",
+       "title": "遼府長垣王",
+       "action": "請"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "恩鉀",
+     "type": "宗室",
+     "aliases": [
+      "長垣王恩鉀",
+      "長垣王"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "遼府長垣王，請賜皇明祖訓、皇明典禮"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-008": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "政務奏議",
+     "subtype": "糾正冊封差官",
+     "summary": "禮部言各王府冊封副使例差給事中等官，近劉瑾革六科不用，宜改正；得旨如舊例行。",
+     "places": [],
+     "main": [],
+     "other": [
+      {
+       "name": "劉瑾",
+       "as": "劉瑾",
+       "title": "太監",
+       "action": "提及"
+      }
+     ],
+     "institutions": [
+      "禮部",
+      "六科"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-009": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "端午免宴",
+     "summary": "端午節，以兵荒免文武百官宴。",
+     "places": [],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-010": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7
+     ],
+     "type": "軍事",
+     "subtype": "盜掠川北",
+     "summary": "四川盜藍廷瑞焚劫塩亭，殺百戶賈雄，知州汪鳳朝戰死；破梓潼、魏城，判官羅明等禦之皆被害，遇官軍於江油，返塩亭循南部縣去；命查勘功罪，死者給棺歛還喪，廕襲如例。",
+     "places": [
+      "塩亭縣",
+      "柳邊驛",
+      "茂州",
+      "梓潼縣",
+      "綿州",
+      "魏城",
+      "劍州",
+      "江油縣",
+      "南部縣",
+      "四川"
+     ],
+     "main": [
+      {
+       "name": "藍廷瑞",
+       "as": "藍廷瑞",
+       "title": "賊首",
+       "action": "入寇"
+      }
+     ],
+     "other": [
+      {
+       "name": "昌佐",
+       "as": "總兵昌佐",
+       "title": "總兵官",
+       "action": "征"
+      },
+      {
+       "name": "賈雄",
+       "as": "賈雄",
+       "title": "百戶",
+       "action": "卒"
+      },
+      {
+       "name": "汪鳳朝",
+       "as": "汪鳳朝",
+       "title": "茂州知州",
+       "action": "卒"
+      },
+      {
+       "name": "馬和",
+       "as": "馬和",
+       "title": "梓潼知縣",
+       "action": "其他"
+      },
+      {
+       "name": "羅明",
+       "as": "羅明",
+       "title": "綿州判官",
+       "action": "戰"
+      },
+      {
+       "name": "羅介",
+       "as": "介",
+       "title": "羅明之子",
+       "action": "戰"
+      },
+      {
+       "name": "王思政",
+       "as": "王思政",
+       "title": "義官",
+       "action": "戰"
+      },
+      {
+       "name": "鄭廷祿",
+       "as": "鄭廷祿",
+       "title": "義官",
+       "action": "戰"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "賈雄",
+     "type": "武官",
+     "aliases": [
+      "雄"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "百戶，禦盜被殺，有司給棺歛還其喪，廕襲如例"
+    },
+    {
+     "name": "汪鳳朝",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "茂州知州，與盜戰馬蹶而死，給棺歛還其喪"
+    },
+    {
+     "name": "馬和",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "梓潼知縣，城破遁於綿州"
+    },
+    {
+     "name": "羅介",
+     "type": "平民",
+     "aliases": [
+      "介"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "綿州判官羅明之子，率眾禦賊，城破被害"
+    },
+    {
+     "name": "王思政",
+     "type": "其他",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "義官，與羅明禦賊，城破被害"
+    },
+    {
+     "name": "鄭廷祿",
+     "type": "其他",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "義官，與羅明禦賊，城破被害"
+    }
+   ],
+   "issues": [
+    "原文末句「雄、鳳、朝、明等」與正文「汪鳳朝」人名對應不盡吻合，疑傳抄有異，姑從正文以汪鳳朝為一人。"
+   ]
+  },
+  "WZ075-011": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "忌辰祭陵",
+     "summary": "孝宗敬皇帝忌辰，奉先殿行祭禮，遣駙馬都尉蔡震祭泰陵。",
+     "places": [
+      "奉先殿",
+      "泰陵"
+     ],
+     "main": [
+      {
+       "name": "蔡震",
+       "as": "駙馬都尉蔡震",
+       "title": "駙馬都尉",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "朱祐樘",
+       "as": "孝宗敬皇帝",
+       "title": "孝宗敬皇帝",
+       "action": "提及"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-012": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "type": "宗室勳戚",
+     "subtype": "選儀賓倫序非宜",
+     "summary": "晉府方山王故嫡長子奇洹女確山郡君選陽曲縣人張龍為儀賓，長史奏龍母郝氏為晉懷王妃妹倫序非宜，詔停婚別選，勿問已成婚，龍停祿米一年，長史等官停俸三月。",
+     "places": [],
+     "main": [
+      {
+       "name": "張龍",
+       "as": "張龍",
+       "title": "儀賓，陽曲縣人",
+       "action": "受"
+      },
+      {
+       "name": "確山郡君",
+       "as": "確山郡君",
+       "title": "晉府方山王故嫡長子奇洹之女",
+       "action": "受"
+      }
+     ],
+     "other": [
+      {
+       "name": "鍾鋌",
+       "as": "方山王鍾鋌",
+       "title": "晉府方山王",
+       "action": "提及"
+      },
+      {
+       "name": "奇洹",
+       "as": "奇洹",
+       "title": "方山王故嫡長子",
+       "action": "提及"
+      },
+      {
+       "name": "郝氏",
+       "as": "郝氏",
+       "title": "張龍之母，晉懷王妃之妹",
+       "action": "提及"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "鍾鋌",
+     "type": "宗室",
+     "aliases": [
+      "方山王鍾鋌"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "晉府方山王"
+    },
+    {
+     "name": "奇洹",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "晉府方山王鍾鋌故嫡長子"
+    },
+    {
+     "name": "確山郡君",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "晉府方山王鍾鋌故嫡長子奇洹之女，封確山郡君"
+    },
+    {
+     "name": "郝氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "陽曲縣",
+     "zi": "",
+     "career": [],
+     "note": "儀賓張龍之母，晉懷王妃之妹"
+    }
+   ],
+   "issues": [
+    "本條儀賓張龍（陽曲縣人）與詞表中之文官張龍同名異人。"
+   ]
+  },
+  "WZ075-013": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "充參將分守",
+     "summary": "以湖廣都指揮僉事史春充右參將，分守靖州。",
+     "places": [
+      "靖州"
+     ],
+     "main": [
+      {
+       "name": "史春",
+       "as": "史春",
+       "title": "湖廣都指揮僉事",
+       "action": "任"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-014": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "乞罷不允",
+     "summary": "太子少保、兵部尚書王敞乞罷，不允，令仍回通政使司掌印管事。",
+     "places": [],
+     "main": [
+      {
+       "name": "王敞",
+       "as": "王敞",
+       "title": "太子少保、兵部尚書",
+       "action": "辭"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "通政使司",
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-015": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "軍事",
+     "subtype": "錄功陞賞",
+     "summary": "錄遼東廣寧鎮安堡斬獲功：太監岑章賞銀十兩、綵幣二表裏，遊擊將軍高欽銀五兩，都指揮僉事郭拳及千百戶以下陞賞者四百人。",
+     "places": [
+      "遼東",
+      "廣寧",
+      "鎮安堡"
+     ],
+     "main": [
+      {
+       "name": "岑章",
+       "as": "岑章",
+       "title": "太監",
+       "action": "賞"
+      },
+      {
+       "name": "高欽",
+       "as": "高欽",
+       "title": "遊擊將軍",
+       "action": "賞"
+      },
+      {
+       "name": "郭拳",
+       "as": "郭拳",
+       "title": "都指揮僉事",
+       "action": "賞"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "郭拳",
+     "type": "武官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "都指揮僉事，錄廣寧鎮安堡功陞賞"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-016": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "財政經濟",
+     "subtype": "蠲免被劫庫銀",
+     "summary": "從巡按御史陸芸奏：山東流賊攻劫濟南等府州縣庫藏糧價銀萬餘兩，覆實如例蠲免，已徵解者准作正德六年之數。",
+     "places": [
+      "山東",
+      "濟南府"
+     ],
+     "main": [
+      {
+       "name": "陸芸",
+       "as": "廵按御史陸芸",
+       "title": "廵按御史",
+       "action": "奏"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "戶部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-017": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "財政經濟",
+     "subtype": "鹽折官俸",
+     "summary": "從戶部侍郎胡富奏，以龍江鹽倉餘鹽折南京文武官俸，每米一石二斗折鹽八斗。",
+     "places": [
+      "南京",
+      "龍江"
+     ],
+     "main": [
+      {
+       "name": "胡富",
+       "as": "戶部侍郎胡富",
+       "title": "戶部侍郎",
+       "action": "奏"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "戶部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-018": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "官員卒附傳",
+     "subtype": "賜謚文莊",
+     "summary": "賜故太子少保、工部尚書謝一夔謚曰文莊，從其孫吏部郎中謝麒之請。",
+     "places": [],
+     "main": [
+      {
+       "name": "謝麒",
+       "as": "麒",
+       "title": "吏部郎中",
+       "action": "請"
+      }
+     ],
+     "other": [
+      {
+       "name": "謝一夔",
+       "as": "謝一夔",
+       "title": "故太子少保、工部尚書",
+       "action": "謚"
+      }
+     ],
+     "institutions": [
+      "吏部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "謝一夔",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [
+      "官至太子少保、工部尚書",
+      "卒後賜謚文莊"
+     ],
+     "note": "已故，本卷賜謚文莊"
+    },
+    {
+     "name": "謝麒",
+     "type": "文官",
+     "aliases": [
+      "麒"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "謝一夔之孫，吏部郎中，請賜謚於朝"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-019": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "祭都城隍",
+     "summary": "遣太常寺官祭都城隍之神。",
+     "places": [],
+     "main": [],
+     "other": [],
+     "institutions": [
+      "太常寺"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-020": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "財政經濟",
+     "subtype": "蠲免稅糧",
+     "summary": "以蟲災免陝西華州、渭南等十一縣正德五年稅糧有差，已徵者准作六年存留之數。",
+     "places": [
+      "陝西",
+      "華州",
+      "渭南縣"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-021": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "賜高年粟帛",
+     "summary": "賜京縣年八十以上者四十六人粟帛。",
+     "places": [],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-022": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "忌辰祭陵",
+     "summary": "仁宗昭皇帝忌辰，奉先殿行祭禮，遣駙馬都尉樊凱祭獻陵。",
+     "places": [
+      "奉先殿",
+      "獻陵"
+     ],
+     "main": [
+      {
+       "name": "樊凱",
+       "as": "駙馬都尉樊凱",
+       "title": "駙馬都尉",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "仁宗昭皇帝",
+       "as": "仁宗昭皇帝",
+       "title": "仁宗昭皇帝",
+       "action": "提及"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-023": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "type": "軍事",
+     "subtype": "覆議江西用兵",
+     "summary": "兵部覆御史徐盈所議江西用兵事宜：請黜罰王嵩、王哲、居達、張昊、董朴，約束狼兵，許饒州土官集眾立功；得旨逮治居達等，狼兵厚犒禁約，民兵聽立功。",
+     "places": [
+      "江西",
+      "姚源洞",
+      "饒州"
+     ],
+     "main": [
+      {
+       "name": "徐盈",
+       "as": "南京福建道監察御史徐盈",
+       "title": "南京福建道監察御史",
+       "action": "奏"
+      }
+     ],
+     "other": [
+      {
+       "name": "王嵩",
+       "as": "太監王嵩",
+       "title": "太監",
+       "action": "罰"
+      },
+      {
+       "name": "王哲",
+       "as": "王哲",
+       "title": "都御史",
+       "action": "罰"
+      },
+      {
+       "name": "居達",
+       "as": "居達",
+       "title": "參議",
+       "action": "罰"
+      },
+      {
+       "name": "張昊",
+       "as": "張昊",
+       "title": "僉事",
+       "action": "罰"
+      },
+      {
+       "name": "董朴",
+       "as": "董朴",
+       "title": "參政",
+       "action": "罰"
+      }
+     ],
+     "institutions": [
+      "兵部",
+      "都察院"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": "姚源洞之敗在先，本條為事後議處"
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-024": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "祭漢壽亭侯",
+     "summary": "遣太常寺官祭漢壽亭侯之神。",
+     "places": [],
+     "main": [],
+     "other": [],
+     "institutions": [
+      "太常寺"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-025": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "改任兵部尚書",
+     "summary": "改刑部尚書何鑑為兵部尚書，鑑疏辭，不允。",
+     "places": [],
+     "main": [
+      {
+       "name": "何鑑",
+       "as": "鑑",
+       "title": "刑部尚書",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "刑部",
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-026": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "升右參政",
+     "summary": "陞福建按察司副使楊子器為河南布政司右參政。",
+     "places": [],
+     "main": [
+      {
+       "name": "楊子器",
+       "as": "楊子器",
+       "title": "福建按察司副使",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-027": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "type": "軍事",
+     "subtype": "磔誅賊首",
+     "summary": "賊首宮大保糾無賴與劉七合，攻破靈璧等州縣及呂梁洪官署，僣號大王；天津兵備副使陳天祥督兵捕獲，詔磔於市，黨十三人梟首，陞天祥俸一級並賜敕獎勵。",
+     "places": [
+      "永清縣",
+      "靈璧縣",
+      "沂水縣",
+      "濰縣",
+      "樂安縣",
+      "泰安州",
+      "陽信縣",
+      "呂梁洪"
+     ],
+     "main": [
+      {
+       "name": "陳天祥",
+       "as": "天津兵備副使陳天祥",
+       "title": "天津兵備副使",
+       "action": "征"
+      },
+      {
+       "name": "宮大保",
+       "as": "宮大保",
+       "title": "賊首，僣號大王",
+       "action": "入寇"
+      }
+     ],
+     "other": [
+      {
+       "name": "劉七",
+       "as": "劉七",
+       "title": "賊",
+       "action": "入寇"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "uncertain_text"
+     ],
+     "time_note": "大保起事攻破州縣在就擒以前"
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "宮大保",
+     "type": "盜賊",
+     "aliases": [
+      "大保"
+     ],
+     "origin": "永清縣",
+     "zi": "",
+     "career": [
+      "起於永清縣吏，縱酒賭博曠役",
+      "糾集無賴與賊劉七合，攻破靈璧等州縣及呂梁洪官署",
+      "僣號大王，所至屠戮",
+      "為陳天祥督兵捕獲，磔於市，黨十三人梟首"
+     ],
+     "note": ""
+    },
+    {
+     "name": "劉七",
+     "type": "盜賊",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "賊，與宮大保合兵攻破州縣"
+    }
+   ],
+   "issues": [
+    "原文「與賊劉七合景虹、靈璧、沂水……」句中「景虹」二字不知何地，疑有訛脫，未敢錄作地名。"
+   ]
+  },
+  "WZ075-028": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3
+     ],
+     "type": "軍事",
+     "subtype": "錄平盜功",
+     "summary": "錄廣東惠、潮二府平盜功：都指揮同知何清等六千八百七人陞賞有差，太監潘忠、都御史劉洪、總兵官柳文各賞銀二十兩，御史王昊、參議翁茂南等各銀五兩。",
+     "places": [
+      "廣東",
+      "惠州府",
+      "潮州府"
+     ],
+     "main": [
+      {
+       "name": "何清",
+       "as": "何清",
+       "title": "都指揮同知",
+       "action": "賞"
+      }
+     ],
+     "other": [
+      {
+       "name": "潘忠",
+       "as": "潘忠",
+       "title": "太監",
+       "action": "賞"
+      },
+      {
+       "name": "劉洪",
+       "as": "劉洪",
+       "title": "都御史",
+       "action": "賞"
+      },
+      {
+       "name": "柳文",
+       "as": "柳文",
+       "title": "總兵官",
+       "action": "賞"
+      },
+      {
+       "name": "王昊",
+       "as": "王昊",
+       "title": "御史",
+       "action": "賞"
+      },
+      {
+       "name": "翁茂南",
+       "as": "翁茂南",
+       "title": "參議",
+       "action": "賞"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "王昊",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "御史，錄廣東平盜功受賞"
+    }
+   ],
+   "issues": [
+    "本條都指揮同知何清與詞表中卷九之武官何清是否同一人無從判定，同名照錄。"
+   ]
+  },
+  "WZ075-029": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "升補翰林春坊",
+     "summary": "陞蔣冕為少詹事仍兼侍讀學士，毛澄為學士，顧清、吳一鵬、倫文敘、賈詠、劉龍、李廷相、陳霽等升補翰林春坊官有差。",
+     "places": [],
+     "main": [
+      {
+       "name": "蔣冕",
+       "as": "蔣冕",
+       "title": "翰林院侍讀學士",
+       "action": "升"
+      },
+      {
+       "name": "毛澄",
+       "as": "毛澄",
+       "title": "侍講學士",
+       "action": "升"
+      },
+      {
+       "name": "顧清",
+       "as": "顧清",
+       "title": "侍讀",
+       "action": "升"
+      },
+      {
+       "name": "吳一鵬",
+       "as": "吳一鵬",
+       "title": "侍講",
+       "action": "升"
+      },
+      {
+       "name": "倫文敘",
+       "as": "倫文敘",
+       "title": "修撰",
+       "action": "升"
+      },
+      {
+       "name": "賈詠",
+       "as": "賈詠",
+       "title": "編修",
+       "action": "升"
+      },
+      {
+       "name": "劉龍",
+       "as": "劉龍",
+       "title": "編修",
+       "action": "升"
+      },
+      {
+       "name": "李廷相",
+       "as": "李廷相",
+       "title": "編修",
+       "action": "升"
+      },
+      {
+       "name": "陳霽",
+       "as": "陳霽",
+       "title": "編修",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "翰林院",
+      "詹事府"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26
+     ],
+     "type": "官員卒附傳",
+     "subtype": "翰林徐穆卒附傳",
+     "summary": "侍讀徐穆名列內閣升補疏中，命下而卒，特進侍讀學士；穆字舜和，吉水人，弘治癸丑榜眼，使朝鮮以禮屈其王，劉瑾調翰林為部屬猶不免，年四十四卒，人皆惜之。",
+     "places": [
+      "朝鮮"
+     ],
+     "main": [
+      {
+       "name": "徐穆",
+       "as": "穆",
+       "title": "侍讀",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "徐永年",
+       "as": "永年",
+       "title": "徐穆之子",
+       "action": "請"
+      },
+      {
+       "name": "朝鮮國王",
+       "as": "國王",
+       "title": "朝鮮國王",
+       "action": "受"
+      },
+      {
+       "name": "倫文敘",
+       "as": "倫",
+       "title": "會試榜首",
+       "action": "提及"
+      },
+      {
+       "name": "董玘",
+       "as": "董玘",
+       "title": "會試榜首",
+       "action": "提及"
+      },
+      {
+       "name": "劉瑾",
+       "as": "劉瑾",
+       "title": "太監",
+       "action": "其他"
+      },
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "遣"
+      }
+     ],
+     "institutions": [
+      "翰林院",
+      "內閣",
+      "吏部"
+     ],
+     "emperor": true,
+     "flags": [
+      "biography"
+     ],
+     "time_note": "附傳所述行實多在正德六年以前"
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "徐永年",
+     "type": "其他",
+     "aliases": [
+      "永年"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "徐穆之子，請贈父侍讀學士，特許之"
+    },
+    {
+     "name": "朝鮮國王",
+     "type": "外國",
+     "aliases": [
+      "國王"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "正德初徐穆頒朔朝鮮時之國王，初郊迎不敬，卒以禮屈"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-030": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "軍事",
+     "subtype": "盜圍陳橋鎮",
+     "summary": "山東盜流入河南，圍都指揮僉事趙玉於陳橋鎮，指揮使𩿾與戰敗績，軍士死者百四十人；都指揮僉事宋振救之解圍，斬五十五級，追至胙城縣復敗之。",
+     "places": [
+      "河南",
+      "陳橋鎮",
+      "胙城縣",
+      "山東"
+     ],
+     "main": [
+      {
+       "name": "宋振",
+       "as": "宋振",
+       "title": "都指揮僉事",
+       "action": "戰"
+      }
+     ],
+     "other": [
+      {
+       "name": "趙玉",
+       "as": "趙玉",
+       "title": "都指揮僉事",
+       "action": "守"
+      },
+      {
+       "name": "𩿾",
+       "as": "𩿾",
+       "title": "指揮使",
+       "action": "戰"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "𩿾",
+     "type": "武官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "指揮使，禦盜戰敗績，軍士死者百四十人"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-031": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "升副使",
+     "summary": "陞貴州按察司僉事陸健為福建副使。",
+     "places": [],
+     "main": [
+      {
+       "name": "陸健",
+       "as": "陸健",
+       "title": "貴州按察司僉事",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-032": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "盜破平度州",
+     "summary": "山東盜攻破平度州，遂抵高密。",
+     "places": [
+      "平度州",
+      "高密縣",
+      "山東"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-033": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "伶人乞退陞奉鑾",
+     "summary": "教坊司左司樂臧賢以疾求退，有旨勉起供職，仍陞為奉鑾；賢以伶人而寵幸如此。",
+     "places": [],
+     "main": [
+      {
+       "name": "臧賢",
+       "as": "臧賢",
+       "title": "教坊司左司樂",
+       "action": "辭"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "教坊司"
+     ],
+     "emperor": false,
+     "flags": [
+      "commentary"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-034": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "宗室勳戚",
+     "subtype": "賜書",
+     "summary": "賜肅王孫弼桓四書大全、孝順事實各一部，從其請。",
+     "places": [],
+     "main": [
+      {
+       "name": "弼桓",
+       "as": "弼桓",
+       "title": "肅王孫",
+       "action": "請"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "弼桓",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "肅王之孫，請賜四書大全、孝順事實"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-035": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "升僉事",
+     "summary": "陞監察御史王注為貴州按察司僉事。",
+     "places": [],
+     "main": [
+      {
+       "name": "王注",
+       "as": "王注",
+       "title": "監察御史",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-036": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "type": "財政經濟",
+     "subtype": "陳言備邊三事",
+     "summary": "戶部右侍郎叢蘭陳言備邊：請懲陝西糧草折色大戶侵費、靈州鹽課照例開中歲五萬引召商糴糧、委鄰近有司官給散各邊軍士折色銀；下戶部覆議皆從之。",
+     "places": [
+      "陝西",
+      "靈州"
+     ],
+     "main": [
+      {
+       "name": "叢蘭",
+       "as": "叢蘭",
+       "title": "戶部右侍郎",
+       "action": "奏"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "戶部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-037": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "特賜蟒衣",
+     "summary": "寧夏總兵官咸寧伯仇龯奏乞蟒衣，詔以其靖亂有功特與之，不為例。",
+     "places": [],
+     "main": [
+      {
+       "name": "仇龯",
+       "as": "仇龯",
+       "title": "寧夏總兵官、咸寧伯",
+       "action": "請"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-038": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "知縣敗盜",
+     "summary": "盜楊謙等掠濬縣，知縣陳滯敗之於達蓆崗，斬其為首者四人、擒九人，盜遂遁入太行山。",
+     "places": [
+      "濬縣",
+      "達蓆崗",
+      "太行山"
+     ],
+     "main": [
+      {
+       "name": "陳滯",
+       "as": "陳滯",
+       "title": "濬縣知縣",
+       "action": "戰"
+      },
+      {
+       "name": "楊謙",
+       "as": "楊謙",
+       "title": "盜",
+       "action": "入寇"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "陳滯",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "濬縣知縣，敗盜楊謙於達蓆崗"
+    }
+   ],
+   "issues": [
+    "盜楊謙與詞表中卷二十八之武官楊謙同名異人。"
+   ]
+  },
+  "WZ075-039": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "冊封諸王王妃",
+     "summary": "上御奉天殿傳制，遣高霳等為正使、黃堂等為副使持節冊封：訏淵為伊王，表秩、睦桎、安泭、徵鈐、祐欒、秉櫸、譽梴等封王，徐氏、雷氏、張氏、尚氏、閆氏、毛氏封各府王妃。",
+     "places": [
+      "奉天殿"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "諭"
+      }
+     ],
+     "other": [
+      {
+       "name": "高霳",
+       "as": "建平伯高霳",
+       "title": "建平伯",
+       "action": "受"
+      },
+      {
+       "name": "張欽",
+       "as": "彭城伯張欽",
+       "title": "彭城伯",
+       "action": "受"
+      },
+      {
+       "name": "衛璋",
+       "as": "宣城伯衛璋",
+       "title": "宣城伯",
+       "action": "受"
+      },
+      {
+       "name": "陳熹",
+       "as": "武平伯陳熹",
+       "title": "武平伯",
+       "action": "受"
+      },
+      {
+       "name": "薛倫",
+       "as": "陽武侯薛倫",
+       "title": "陽武侯",
+       "action": "受"
+      },
+      {
+       "name": "周瑭",
+       "as": "長寧伯周瑭",
+       "title": "長寧伯",
+       "action": "受"
+      },
+      {
+       "name": "吳世忠",
+       "as": "吳世忠",
+       "title": "大理寺右寺丞",
+       "action": "受"
+      },
+      {
+       "name": "蔣壑",
+       "as": "定西侯蔣壑",
+       "title": "定西侯",
+       "action": "受"
+      },
+      {
+       "name": "張坤",
+       "as": "安鄉伯張坤",
+       "title": "安鄉伯",
+       "action": "受"
+      },
+      {
+       "name": "黃堂",
+       "as": "黃堂",
+       "title": "中書舍人",
+       "action": "受"
+      },
+      {
+       "name": "吳玉榮",
+       "as": "吳玉榮",
+       "title": "兵科給事中",
+       "action": "受"
+      },
+      {
+       "name": "侯宜正",
+       "as": "侯宜正",
+       "title": "兵部員外郎",
+       "action": "受"
+      },
+      {
+       "name": "牛綱",
+       "as": "牛綱",
+       "title": "中書舍人",
+       "action": "受"
+      },
+      {
+       "name": "穆孔暉",
+       "as": "穆孔暉",
+       "title": "翰林院檢討",
+       "action": "受"
+      },
+      {
+       "name": "李繼先",
+       "as": "李繼先",
+       "title": "中書舍人",
+       "action": "受"
+      },
+      {
+       "name": "宋冕",
+       "as": "宋冕",
+       "title": "禮部員外郎",
+       "action": "受"
+      },
+      {
+       "name": "翟宗仁",
+       "as": "翟宗仁",
+       "title": "鴻臚寺左寺丞",
+       "action": "受"
+      },
+      {
+       "name": "胡頤",
+       "as": "胡頤",
+       "title": "中書舍人",
+       "action": "受"
+      },
+      {
+       "name": "訏淵",
+       "as": "伊府世子訏淵",
+       "title": "伊府世子，冊為伊王",
+       "action": "受"
+      },
+      {
+       "name": "徐氏",
+       "as": "徐氏",
+       "title": "冊為伊王妃",
+       "action": "受"
+      },
+      {
+       "name": "表秩",
+       "as": "表秩",
+       "title": "晉府靖王庶第四子，冊為靖安王",
+       "action": "受"
+      },
+      {
+       "name": "睦桎",
+       "as": "睦桎",
+       "title": "周府悼王庶第四子，冊為應城王",
+       "action": "受"
+      },
+      {
+       "name": "睦楮",
+       "as": "睦楮",
+       "title": "悼王庶第五子，冊為益陽王",
+       "action": "受"
+      },
+      {
+       "name": "睦椔",
+       "as": "睦椔",
+       "title": "悼王庶第六子，冊為奉新王",
+       "action": "受"
+      },
+      {
+       "name": "安㳋",
+       "as": "安㳋",
+       "title": "河陰康簡王庶第二子，冊為河陰王",
+       "action": "受"
+      },
+      {
+       "name": "安泭",
+       "as": "安泭",
+       "title": "鎮平端裕王庶第二子，冊為鎮平王",
+       "action": "受"
+      },
+      {
+       "name": "雷氏",
+       "as": "雷氏",
+       "title": "冊為鎮平王妃",
+       "action": "受"
+      },
+      {
+       "name": "安𣲶",
+       "as": "安𣲶",
+       "title": "河清昭和王庶第二子，冊為河清王",
+       "action": "受"
+      },
+      {
+       "name": "張氏",
+       "as": "張氏",
+       "title": "安𣲶夫人，冊為清河王妃",
+       "action": "受"
+      },
+      {
+       "name": "徵鈐",
+       "as": "徵鈐",
+       "title": "韓府襄陵恭惠王庶長子，冊為襄陵王",
+       "action": "受"
+      },
+      {
+       "name": "祐欒",
+       "as": "祐欒",
+       "title": "徽府徽莊王庶第六子，冊為陽城王",
+       "action": "受"
+      },
+      {
+       "name": "尚琬",
+       "as": "尚琬",
+       "title": "醫官",
+       "action": "提及"
+      },
+      {
+       "name": "尚氏",
+       "as": "尚氏",
+       "title": "醫官尚琬長女，冊為徽王妃",
+       "action": "受"
+      },
+      {
+       "name": "徽王",
+       "as": "徽王",
+       "title": "徽府親王",
+       "action": "受"
+      },
+      {
+       "name": "秉櫸",
+       "as": "秉櫸",
+       "title": "秦府永興榮惠王庶堂姪，襲封永興王",
+       "action": "受"
+      },
+      {
+       "name": "岷王",
+       "as": "岷王",
+       "title": "岷府親王",
+       "action": "提及"
+      },
+      {
+       "name": "譽梴",
+       "as": "譽梴",
+       "title": "岷王嫡第三子，冊為建德王",
+       "action": "受"
+      },
+      {
+       "name": "閆敬",
+       "as": "閆敬",
+       "title": "知縣",
+       "action": "提及"
+      },
+      {
+       "name": "閆氏",
+       "as": "閆氏",
+       "title": "知縣閆敬長女，冊為鄭王繼妃",
+       "action": "受"
+      },
+      {
+       "name": "鄭王",
+       "as": "鄭王",
+       "title": "鄭府親王",
+       "action": "受"
+      },
+      {
+       "name": "毛廷式",
+       "as": "毛廷式",
+       "title": "中兵馬副指揮",
+       "action": "提及"
+      },
+      {
+       "name": "毛氏",
+       "as": "毛氏",
+       "title": "中兵馬副指揮毛廷式長女，冊為遼世子妃",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": true,
+     "flags": [
+      "uncertain_text"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "訏淵",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "伊府世子，正德六年冊為伊王"
+    },
+    {
+     "name": "徐氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "冊為伊王妃"
+    },
+    {
+     "name": "表秩",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "晉府靖王庶第四子，由鎮國將軍冊為靖安王"
+    },
+    {
+     "name": "安泭",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "鎮平端裕王庶第二子，冊為鎮平王"
+    },
+    {
+     "name": "雷氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "安泭夫人，冊為鎮平王妃"
+    },
+    {
+     "name": "安𣲶",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "河清昭和王庶第二子，冊為河清王"
+    },
+    {
+     "name": "張氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "安𣲶夫人，冊為清河王妃（原文河清、清河互異）"
+    },
+    {
+     "name": "徵鈐",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "韓府襄陵恭惠王庶長子，冊為襄陵王"
+    },
+    {
+     "name": "祐欒",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "徽府徽莊王庶第六子，冊為陽城王"
+    },
+    {
+     "name": "尚琬",
+     "type": "其他",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "醫官，尚氏之父"
+    },
+    {
+     "name": "尚氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "醫官尚琬長女，冊為徽王妃"
+    },
+    {
+     "name": "譽梴",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "岷王嫡第三子，冊為建德王"
+    },
+    {
+     "name": "閆敬",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "知縣，閆氏之父"
+    },
+    {
+     "name": "閆氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "知縣閆敬長女，冊為鄭王繼妃"
+    },
+    {
+     "name": "毛廷式",
+     "type": "其他",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "中兵馬副指揮，毛氏之父"
+    },
+    {
+     "name": "毛氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "中兵馬副指揮毛廷式長女，冊為遼世子妃"
+    },
+    {
+     "name": "薛倫",
+     "type": "勳臣",
+     "aliases": [
+      "陽武侯薛倫"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "陽武侯，正使"
+    },
+    {
+     "name": "黃堂",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "中書舍人，副使"
+    },
+    {
+     "name": "侯宜正",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "兵部員外郎，副使"
+    },
+    {
+     "name": "翟宗仁",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "鴻臚寺左寺丞，副使"
+    }
+   ],
+   "issues": [
+    "原文「冊封伊府世子訏淵為伊王妃，徐氏為伊王妃」，前一「王妃」疑當為「王」字之訛；又「安𣲶為河清王，夫人張氏為清河王妃」河清、清河互異，並存原文。"
+   ]
+  },
+  "WZ075-040": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+     ],
+     "type": "軍事",
+     "subtype": "會兵截殺流盜",
+     "summary": "河南盜入湖廣，由應山破雲夢、掠黃州，都指揮張塤追敗之，其趨江西掠星子縣，趙越敗之於左蠡；兵部請令江西、湖廣等處都御史會兵截殺，從之。",
+     "places": [
+      "應山縣",
+      "雲夢縣",
+      "黃州府",
+      "星子縣",
+      "左蠡",
+      "湖廣",
+      "江西",
+      "河南"
+     ],
+     "main": [
+      {
+       "name": "張塤",
+       "as": "張塤",
+       "title": "都指揮",
+       "action": "戰"
+      },
+      {
+       "name": "趙越",
+       "as": "趙越",
+       "title": "都指揮",
+       "action": "戰"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "趙越",
+     "type": "武官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "都指揮，敗盜於江西左蠡"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-041": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "乞致仕不允",
+     "summary": "都察院右副都御史周南乞致仕，不許。",
+     "places": [],
+     "main": [
+      {
+       "name": "周南",
+       "as": "周南",
+       "title": "都察院右副都御史",
+       "action": "辭"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "都察院"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-042": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "升僉都御史撫遼東",
+     "summary": "陞河南按察司按察使彭澤為都察院右僉都御史，廵撫遼東地方。",
+     "places": [
+      "遼東"
+     ],
+     "main": [
+      {
+       "name": "彭澤",
+       "as": "彭澤",
+       "title": "河南按察司按察使",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "都察院"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-043": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "復除僉事",
+     "summary": "復除原任吏部主事孫磐為河南按察司僉事。",
+     "places": [],
+     "main": [
+      {
+       "name": "孫磐",
+       "as": "孫磐",
+       "title": "原任吏部主事",
+       "action": "任"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-044": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "朝貢外交",
+     "subtype": "番僧朝貢",
+     "summary": "撒藏等寺都綱番僧祿竹堅剉、法藏等寺剌麻番僧劄掛尖昝等各貢馬匹方物，賜綵叚鈔錠有差。",
+     "places": [],
+     "main": [
+      {
+       "name": "祿竹堅剉",
+       "as": "祿竹堅剉",
+       "title": "撒藏等寺都綱番僧",
+       "action": "朝貢"
+      },
+      {
+       "name": "劄掛尖昝",
+       "as": "劄掛尖昝",
+       "title": "法藏等寺剌麻番僧",
+       "action": "朝貢"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "祿竹堅剉",
+     "type": "僧道",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "撒藏等寺都綱番僧，入貢馬匹方物"
+    },
+    {
+     "name": "劄掛尖昝",
+     "type": "僧道",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "法藏等寺剌麻番僧，入貢馬匹方物"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-045": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "超擢太僕少卿",
+     "summary": "陞整飭天津等處兵備山東副使陳天祥為太僕寺少卿，仍管兵備事，以御史蔣瑤言其謀勇宜超用；初擒巨盜已陞俸一級。",
+     "places": [],
+     "main": [
+      {
+       "name": "陳天祥",
+       "as": "陳天祥",
+       "title": "整飭天津等處兵備山東按察司副使",
+       "action": "升"
+      }
+     ],
+     "other": [
+      {
+       "name": "蔣瑤",
+       "as": "蔣瑤",
+       "title": "御史",
+       "action": "薦"
+      }
+     ],
+     "institutions": [
+      "太僕寺"
+     ],
+     "emperor": false,
+     "flags": [
+      "retrospective"
+     ],
+     "time_note": "擒巨盜陞俸一級在正德六年五月以前"
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-046": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "復除按察使",
+     "summary": "復除邢義為河南按察司按察使。",
+     "places": [],
+     "main": [
+      {
+       "name": "邢義",
+       "as": "邢義",
+       "title": "河南按察司按察使",
+       "action": "任"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-047": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "升鹽運使",
+     "summary": "陞貴州思南府知府甯閱為山東都轉運塩使司運使。",
+     "places": [],
+     "main": [
+      {
+       "name": "甯閱",
+       "as": "甯閱",
+       "title": "貴州思南府知府",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "甯閱",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "原任貴州思南府知府，陞山東都轉運塩使司運使"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-048": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "乞罷不允",
+     "summary": "工部右侍郎李堂乞罷，不許。",
+     "places": [],
+     "main": [
+      {
+       "name": "李堂",
+       "as": "李堂",
+       "title": "工部右侍郎",
+       "action": "辭"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "工部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-049": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3
+     ],
+     "type": "人事任免",
+     "subtype": "升左右都御史",
+     "summary": "陞提督軍務右都御史馬中錫為左都御史、右副都御史王鼎為右都御史，中錫俟賊平回院掌印管事。",
+     "places": [],
+     "main": [
+      {
+       "name": "馬中錫",
+       "as": "馬中錫",
+       "title": "提督軍務都察院右都御史",
+       "action": "升"
+      },
+      {
+       "name": "王鼎",
+       "as": "王鼎",
+       "title": "右副都御史",
+       "action": "升"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "都察院"
+     ],
+     "emperor": false,
+     "flags": [
+      "collation"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-050": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "天文曆象",
+     "subtype": "日暈黑氣",
+     "summary": "江西南昌府日有紅白暈，中浮青黑氣，有頃而散。",
+     "places": [
+      "南昌府"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-051": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "人事任免",
+     "subtype": "致仕乘傳歸",
+     "summary": "太子少保、兵部尚書王敞以仍掌通政不安其職，乞致仕許之，命乘傳以歸，有司月給米三石、歲撥役夫四人。",
+     "places": [],
+     "main": [
+      {
+       "name": "王敞",
+       "as": "王敞",
+       "title": "太子少保、兵部尚書",
+       "action": "辭"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "通政使司",
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-052": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "撥馬擊盜",
+     "summary": "從都御史陶琰請，以淮安、鳳陽孳牧馬六百匹給指揮韓廣等擊盜於淮安。",
+     "places": [
+      "淮安府",
+      "鳳陽府"
+     ],
+     "main": [
+      {
+       "name": "韓廣",
+       "as": "韓廣",
+       "title": "指揮",
+       "action": "受"
+      }
+     ],
+     "other": [
+      {
+       "name": "陶琰",
+       "as": "陶琰",
+       "title": "都御史",
+       "action": "請"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "韓廣",
+     "type": "武官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "指揮，受孳牧馬六百匹擊盜於淮安"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-053": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      5,
+      6
+     ],
+     "type": "軍事",
+     "subtype": "議剿藍廷瑞",
+     "summary": "總制都御史洪鐘奏藍廷瑞等遇官軍輒遁、地廣山深難殄滅，且四川兵無將領，乞改總兵昌佐統之協剿；兵部議令韋興會都御史林俊、總兵楊宏夾攻，從之。",
+     "places": [
+      "四川"
+     ],
+     "main": [
+      {
+       "name": "洪鐘",
+       "as": "洪鐘",
+       "title": "總制都御史",
+       "action": "奏"
+      }
+     ],
+     "other": [
+      {
+       "name": "藍廷瑞",
+       "as": "藍廷瑞",
+       "title": "賊首",
+       "action": "入寇"
+      },
+      {
+       "name": "昌佐",
+       "as": "昌佐",
+       "title": "總兵官",
+       "action": "征"
+      },
+      {
+       "name": "韋興",
+       "as": "韋興",
+       "title": "太監",
+       "action": "征"
+      },
+      {
+       "name": "林俊",
+       "as": "林俊",
+       "title": "都御史",
+       "action": "征"
+      },
+      {
+       "name": "楊宏",
+       "as": "楊宏",
+       "title": "總兵官",
+       "action": "征"
+      }
+     ],
+     "institutions": [
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      3,
+      4,
+      5,
+      6
+     ],
+     "type": "軍事",
+     "subtype": "松潘番僧作亂",
+     "summary": "太監韋興奏松潘綽嶺寺番僧雪郎王出作亂被官軍擊斬，其黨焚紅花屯、據黃土坡山，執指揮胡寧、殺千戶史寬；兵部議改高崇熙提督松潘軍務兼理巡撫，從之。",
+     "places": [
+      "松潘"
+     ],
+     "main": [
+      {
+       "name": "韋興",
+       "as": "韋興",
+       "title": "太監",
+       "action": "奏"
+      }
+     ],
+     "other": [
+      {
+       "name": "雪郎王出",
+       "as": "雪郎王出",
+       "title": "松潘綽嶺寺番僧",
+       "action": "入寇"
+      },
+      {
+       "name": "胡寧",
+       "as": "胡寧",
+       "title": "指揮",
+       "action": "戰"
+      },
+      {
+       "name": "史寬",
+       "as": "史寬",
+       "title": "千戶",
+       "action": "卒"
+      },
+      {
+       "name": "高崇熙",
+       "as": "高崇熙",
+       "title": "廵視都御史",
+       "action": "任"
+      }
+     ],
+     "institutions": [
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "雪郎王出",
+     "type": "僧道",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "松潘綽嶺寺番僧，作亂，諭之弗順，為官軍擊斬"
+    },
+    {
+     "name": "胡寧",
+     "type": "武官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "指揮，與番賊戰被執"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-054": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "盜掠商城固始",
+     "summary": "盜由湖廣復攻河南商城縣，劫其庫獄，經固始縣，轉入潁州。",
+     "places": [
+      "湖廣",
+      "河南",
+      "商城縣",
+      "固始縣",
+      "潁州"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": [
+    "原文「啇城縣」即商城縣，據通行寫法著錄。"
+   ]
+  },
+  "WZ075-055": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "財政經濟",
+     "subtype": "發銀給軍儲",
+     "summary": "發戶部運糧價並大倉銀於大同、宣府各五萬兩，以給軍儲。",
+     "places": [
+      "大同",
+      "宣府"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [
+      "戶部"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-056": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "宦官內臣",
+     "subtype": "革分守內臣",
+     "summary": "革劉家口、遵化、灣陽關分守內臣，命左監梁㻽、太監劉睿復為守備；各處守備分守協守等官近年奏討名號及旗牌關防者，俱令查革改正。",
+     "places": [
+      "劉家口",
+      "遵化",
+      "灣陽關"
+     ],
+     "main": [
+      {
+       "name": "梁㻽",
+       "as": "梁㻽",
+       "title": "左監",
+       "action": "任"
+      },
+      {
+       "name": "劉睿",
+       "as": "劉睿",
+       "title": "太監",
+       "action": "任"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "梁㻽",
+     "type": "宦官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "左監，命復為守備"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-057": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "選京營南京軍",
+     "summary": "命太監張永、兵部尚書何鑑及科道官各一員選京營軍；南京守備太監黃偉參贊機務、兵部尚書柴昇及科道官各一員選南京軍，俱賜之敕。",
+     "places": [
+      "南京"
+     ],
+     "main": [
+      {
+       "name": "張永",
+       "as": "張永",
+       "title": "太監",
+       "action": "任"
+      },
+      {
+       "name": "何鑑",
+       "as": "何鑑",
+       "title": "兵部尚書",
+       "action": "任"
+      }
+     ],
+     "other": [
+      {
+       "name": "黃偉",
+       "as": "黃偉",
+       "title": "南京守備太監",
+       "action": "任"
+      },
+      {
+       "name": "柴昇",
+       "as": "柴昇",
+       "title": "兵部尚書",
+       "action": "任"
+      }
+     ],
+     "institutions": [
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      2
+     ],
+     "type": "天文曆象",
+     "subtype": "流星",
+     "summary": "夜，東方流星如盞，赤色，有光。",
+     "places": [],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-058": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4
+     ],
+     "type": "宦官內臣",
+     "subtype": "裁革倉監內臣",
+     "summary": "從巡按山東御史陸芸奏裁臨清、廣積二倉添設內臣；戶部言京倉監督四十一人、通倉及淮徐水次亦多，因具名上請，詔留蔡用等二十人，梁義等二十五人取回，蘇鎮等十人候問結。",
+     "places": [
+      "臨清",
+      "通州",
+      "淮安府",
+      "徐州"
+     ],
+     "main": [
+      {
+       "name": "陸芸",
+       "as": "陸芸",
+       "title": "廵按山東御史",
+       "action": "奏"
+      }
+     ],
+     "other": [
+      {
+       "name": "蔡用",
+       "as": "蔡用",
+       "title": "監督倉內臣",
+       "action": "任"
+      },
+      {
+       "name": "梁義",
+       "as": "梁義",
+       "title": "監督倉內臣",
+       "action": "罷"
+      },
+      {
+       "name": "蘇鎮",
+       "as": "蘇鎮",
+       "title": "監督倉內臣",
+       "action": "罰"
+      }
+     ],
+     "institutions": [
+      "戶部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "梁義",
+     "type": "宦官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "添設監倉內臣，取回京"
+    },
+    {
+     "name": "蘇鎮",
+     "type": "宦官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "添設監倉內臣，已提問，候問結以聞"
+    }
+   ],
+   "issues": []
+  },
+  "WZ075-059": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "盜掠沛縣",
+     "summary": "盜楊成等掠沛縣，指揮費寧、趙鳳禦之敗績，千戶劉經戰死。",
+     "places": [
+      "沛縣"
+     ],
+     "main": [
+      {
+       "name": "楊成",
+       "as": "楊成",
+       "title": "盜",
+       "action": "入寇"
+      },
+      {
+       "name": "費寧",
+       "as": "費寧",
+       "title": "指揮",
+       "action": "戰"
+      },
+      {
+       "name": "趙鳳",
+       "as": "趙鳳",
+       "title": "指揮",
+       "action": "戰"
+      }
+     ],
+     "other": [
+      {
+       "name": "劉經",
+       "as": "劉經",
+       "title": "千戶",
+       "action": "卒"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "楊成",
+     "type": "盜賊",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "盜，掠沛縣"
+    },
+    {
+     "name": "費寧",
+     "type": "武官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "指揮，禦盜於沛縣敗績"
+    }
+   ],
+   "issues": [
+    "指揮趙鳳與詞表中卷三十九之生員趙鳳是否同一人無從判定，同名照錄。"
+   ]
+  },
+  "WZ075-060": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "賞獲功官軍",
+     "summary": "賞廣東樂昌等處獲功官軍三千三十人鈔絹、布有差。",
+     "places": [
+      "樂昌縣",
+      "廣東"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-061": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "軍事",
+     "subtype": "增設兵備",
+     "summary": "增設江西九江府兵備副使，移守備都指揮於安慶，以撫按官奏其地多盜故也。",
+     "places": [
+      "九江府",
+      "安慶"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ075-062": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "軍事",
+     "subtype": "馬政寬免",
+     "summary": "從兵部議：山東、河南、應天、南北直隸兵荒相仍，今歲孳生馬駒暫免遣官印記，種兒騍馬被掠者即以所獲盜馬給補。",
+     "places": [
+      "山東",
+      "河南",
+      "應天",
+      "北直隸",
+      "南直隸"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [
+      "兵部"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  }
+ }
+}

@@ -1,0 +1,524 @@
+[
+ {
+  "juan": 4,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 10,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 15,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 24,
+  "type": "shuo_ganzhi_lacuna",
+  "raw": "辰"
+ },
+ {
+  "juan": 37,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 40,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 42,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 48,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 55,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 69,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 71,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 72,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 73,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 96,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 103,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 104,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 113,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 121,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 122,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 125,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 127,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 128,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 142,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 143,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 145,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 151,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 152,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 157,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 169,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 195,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 196,
+  "type": "tail_title_absent"
+ },
+ {
+  "juan": 24,
+  "type": "shuo_ganzhi_conflict",
+  "header": "辰",
+  "derived": "甲辰",
+  "note": "月頭干支與前後卷朔日鏈不符，已按鏈式約束糾正"
+ },
+ {
+  "juan": 80,
+  "type": "shuo_ganzhi_conflict",
+  "header": "戊寅",
+  "derived": "丁丑",
+  "note": "月頭干支與前後卷朔日鏈不符，已按鏈式約束糾正"
+ },
+ {
+  "juan": 92,
+  "type": "shuo_ambiguous_day",
+  "alternatives": [
+   "辛未",
+   "壬申"
+  ],
+  "note": "朔日在兩個相鄰選項間無法由文本判定，已取其一"
+ },
+ {
+  "juan": 117,
+  "type": "shuo_ganzhi_conflict",
+  "header": "庚辰",
+  "derived": "己丑",
+  "note": "月頭干支與前後卷朔日鏈不符，已按鏈式約束糾正"
+ },
+ {
+  "juan": 191,
+  "type": "header_toc_conflict",
+  "header": [
+   "正德",
+   5,
+   "九",
+   false
+  ],
+  "toc": [
+   "正德",
+   15,
+   "九",
+   false
+  ],
+  "adopted": "toc"
+ },
+ {
+  "juan": 193,
+  "type": "shuo_ganzhi_conflict",
+  "header": "戊午",
+  "derived": "乙卯",
+  "note": "月頭干支與前後卷朔日鏈不符，已按鏈式約束糾正"
+ },
+ {
+  "juan": 194,
+  "type": "shuo_ganzhi_conflict",
+  "header": "己亥",
+  "derived": "乙酉",
+  "note": "月頭干支與前後卷朔日鏈不符，已按鏈式約束糾正"
+ },
+ {
+  "juan": 196,
+  "type": "shuo_ganzhi_conflict",
+  "header": "甲午",
+  "derived": "甲申",
+  "note": "月頭干支與前後卷朔日鏈不符，已按鏈式約束糾正"
+ },
+ {
+  "juan": 197,
+  "type": "inline_month_header_used",
+  "next_shuo": "壬午",
+  "note": "末卷末尾含下月記事，下月朔日取自文內月頭"
+ },
+ {
+  "juan": 6,
+  "type": "ganzhi_inferred",
+  "raw": "庚午",
+  "inferred": "庚申",
+  "day": 9,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 6,
+  "entry_id": "WZ006-029",
+  "type": "ganzhi_inferred",
+  "raw": "庚午",
+  "inferred": "庚申"
+ },
+ {
+  "juan": 9,
+  "type": "next_month_entry",
+  "raw": "辛亥",
+  "day": 1,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 9,
+  "entry_id": "WZ009-061",
+  "type": "next_month_entry",
+  "raw": "辛亥"
+ },
+ {
+  "juan": 11,
+  "type": "ganzhi_inferred",
+  "raw": "乙酉",
+  "inferred": "己酉",
+  "day": 29,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 11,
+  "entry_id": "WZ011-069",
+  "type": "ganzhi_inferred",
+  "raw": "乙酉",
+  "inferred": "己酉"
+ },
+ {
+  "juan": 20,
+  "type": "day_order_anomaly",
+  "raw": "丁未",
+  "day": 3,
+  "note": "原文此條日序早於前條，照錄原文"
+ },
+ {
+  "juan": 20,
+  "entry_id": "WZ020-006",
+  "type": "day_order_anomaly",
+  "raw": "丁未"
+ },
+ {
+  "juan": 25,
+  "type": "ganzhi_inferred",
+  "raw": "壬申",
+  "inferred": "壬辰",
+  "day": 19,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 25,
+  "entry_id": "WZ025-041",
+  "type": "ganzhi_inferred",
+  "raw": "壬申",
+  "inferred": "壬辰"
+ },
+ {
+  "juan": 31,
+  "type": "next_month_entry",
+  "raw": "戊午",
+  "day": 19,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 31,
+  "type": "day_order_anomaly",
+  "raw": "己亥",
+  "day": 29,
+  "note": "原文此條日序早於前條，照錄原文"
+ },
+ {
+  "juan": 31,
+  "entry_id": "WZ031-077",
+  "type": "next_month_entry",
+  "raw": "戊午"
+ },
+ {
+  "juan": 31,
+  "entry_id": "WZ031-079",
+  "type": "day_order_anomaly",
+  "raw": "己亥"
+ },
+ {
+  "juan": 42,
+  "type": "ganzhi_inferred",
+  "raw": "丁丑",
+  "inferred": "丁巳",
+  "day": 22,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 42,
+  "entry_id": "WZ042-051",
+  "type": "ganzhi_inferred",
+  "raw": "丁丑",
+  "inferred": "丁巳"
+ },
+ {
+  "juan": 55,
+  "type": "ganzhi_inferred",
+  "raw": "甲午",
+  "inferred": "甲子",
+  "day": 5,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 55,
+  "type": "ganzhi_inferred",
+  "raw": "辛酉",
+  "inferred": "辛巳",
+  "day": 22,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 55,
+  "entry_id": "WZ055-014",
+  "type": "ganzhi_inferred",
+  "raw": "甲午",
+  "inferred": "甲子"
+ },
+ {
+  "juan": 55,
+  "entry_id": "WZ055-047",
+  "type": "ganzhi_inferred",
+  "raw": "辛酉",
+  "inferred": "辛巳"
+ },
+ {
+  "juan": 75,
+  "type": "ganzhi_inferred",
+  "raw": "戊子",
+  "inferred": "戊午",
+  "day": 9,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 75,
+  "type": "ganzhi_inferred",
+  "raw": "乙巳",
+  "inferred": "己巳",
+  "day": 20,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 75,
+  "entry_id": "WZ075-014",
+  "type": "ganzhi_inferred",
+  "raw": "戊子",
+  "inferred": "戊午"
+ },
+ {
+  "juan": 75,
+  "entry_id": "WZ075-040",
+  "type": "ganzhi_inferred",
+  "raw": "乙巳",
+  "inferred": "己巳"
+ },
+ {
+  "juan": 79,
+  "type": "next_month_entry",
+  "raw": "丁丑",
+  "day": 1,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 79,
+  "entry_id": "WZ079-057",
+  "type": "next_month_entry",
+  "raw": "丁丑"
+ },
+ {
+  "juan": 131,
+  "type": "ganzhi_inferred",
+  "raw": "己酉",
+  "inferred": "己丑",
+  "day": 7,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 131,
+  "entry_id": "WZ131-010",
+  "type": "ganzhi_inferred",
+  "raw": "己酉",
+  "inferred": "己丑"
+ },
+ {
+  "juan": 173,
+  "type": "ganzhi_inferred",
+  "raw": "壬申",
+  "inferred": "壬午",
+  "day": 19,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 173,
+  "entry_id": "WZ173-032",
+  "type": "ganzhi_inferred",
+  "raw": "壬申",
+  "inferred": "壬午"
+ },
+ {
+  "juan": 176,
+  "type": "day_order_anomaly",
+  "raw": "丙辰",
+  "day": 25,
+  "note": "原文此條日序早於前條，照錄原文"
+ },
+ {
+  "juan": 176,
+  "entry_id": "WZ176-086",
+  "type": "day_order_anomaly",
+  "raw": "丙辰"
+ },
+ {
+  "juan": 181,
+  "type": "ganzhi_inferred",
+  "raw": "乙卯",
+  "inferred": "己卯",
+  "day": 19,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 181,
+  "entry_id": "WZ181-017",
+  "type": "ganzhi_inferred",
+  "raw": "乙卯",
+  "inferred": "己卯"
+ },
+ {
+  "juan": 189,
+  "type": "ganzhi_inferred",
+  "raw": "己丑",
+  "inferred": "乙丑",
+  "day": 10,
+  "note": "日期頭與前後條日序不合，以同干或同支唯一可解者推定"
+ },
+ {
+  "juan": 189,
+  "entry_id": "WZ189-016",
+  "type": "ganzhi_inferred",
+  "raw": "己丑",
+  "inferred": "乙丑"
+ },
+ {
+  "juan": 192,
+  "type": "next_month_entry",
+  "raw": "癸亥",
+  "day": 9,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 192,
+  "type": "day_order_anomaly",
+  "raw": "甲寅",
+  "day": 30,
+  "note": "原文此條日序早於前條，照錄原文"
+ },
+ {
+  "juan": 192,
+  "entry_id": "WZ192-016",
+  "type": "next_month_entry",
+  "raw": "癸亥"
+ },
+ {
+  "juan": 192,
+  "entry_id": "WZ192-017",
+  "type": "day_order_anomaly",
+  "raw": "甲寅"
+ },
+ {
+  "juan": 197,
+  "type": "next_month_entry",
+  "raw": "辛卯",
+  "day": 10,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 197,
+  "type": "next_month_entry",
+  "raw": "丁酉",
+  "day": 16,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 197,
+  "type": "next_month_entry",
+  "raw": "癸卯",
+  "day": 22,
+  "note": "此條日序超出本月，屬下月"
+ },
+ {
+  "juan": 197,
+  "entry_id": "WZ197-038",
+  "type": "next_month_entry",
+  "raw": "辛卯"
+ },
+ {
+  "juan": 197,
+  "entry_id": "WZ197-039",
+  "type": "next_month_entry",
+  "raw": "丁酉"
+ },
+ {
+  "juan": 197,
+  "entry_id": "WZ197-040",
+  "type": "next_month_entry",
+  "raw": "癸卯"
+ }
+]

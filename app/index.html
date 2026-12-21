@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>明武宗實錄 · 歷史事件數字化研究系統</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body class="nodetail">
+<header id="topbar">
+  <div class="brand">明武宗毅皇帝實錄<small>歷史事件數字化研究系統</small></div>
+  <nav id="views">
+    <button data-view="chronicle" class="on" title="按年月日順序閱覽全部事件">編年</button>
+    <button data-view="biography" title="選一個人，看其一生活動">紀傳</button>
+    <button data-view="network" title="人物之間的共同活動網絡">關係網絡</button>
+    <button data-view="place" title="選一個地點，看此地先後發生的事">地點</button>
+    <button data-view="map" title="在地圖上查看事件發生地">地圖</button>
+    <button data-view="stats" title="統計圖表與數字化進度">統計</button>
+    <button data-view="front" title="序、進實錄表、修纂凡例、修纂官、目錄（原文照錄）">卷首文獻</button>
+  </nav>
+  <div class="timerange">
+    <span class="lbl">時間範圍</span>
+    <select id="rangeFrom" title="起始月"></select><span>至</span><select id="rangeTo" title="截止月"></select>
+    <button id="rangeAll" class="ghost" title="恢復為全部時間">全部</button>
+  </div>
+  <div class="search">
+    <input id="globalSearch" placeholder="搜索人物、地名、事件關鍵詞" autocomplete="off">
+    <div id="searchResults" class="popover"></div>
+  </div>
+</header>
+
+<main id="main">
+  <!-- 編年 -->
+  <section id="view-chronicle" class="view on">
+    <aside class="side">
+      <div class="side-title">年月</div>
+      <div id="yearList" class="year-list"></div>
+    </aside>
+    <div class="content">
+      <div class="toolbar" id="chronToolbar"></div>
+      <div id="chronBody" class="scroll"></div>
+    </div>
+  </section>
+
+  <!-- 紀傳 -->
+  <section id="view-biography" class="view">
+    <aside class="side">
+      <div class="side-title">人物<small id="bioCount"></small></div>
+      <input id="personSearch" class="input" placeholder="輸入姓名或別稱">
+      <div id="personList" class="scroll"></div>
+    </aside>
+    <div class="content">
+      <div id="bioBody" class="scroll"><div class="empty">在左側選擇或搜索一位人物，查看其檔案與全部活動。</div></div>
+    </div>
+  </section>
+
+  <!-- 關係網絡 -->
+  <section id="view-network" class="view">
+    <aside class="side">
+      <div class="side-title">網絡設置</div>
+      <label class="row">人物數量上限 <output id="netNOut">60</output>
+        <input type="range" id="netN" min="15" max="250" step="5" value="60"></label>
+      <label class="row"><input type="checkbox" id="netEmperor"> 含皇帝（朱厚照）</label>
+      <label class="row">關係依據
+        <select id="netMode"><option value="all">共同參與同一事件</option>
+        <option value="main">同為主體人物</option></select></label>
+      <label class="row">連線最少共同事件數
+        <select id="netMin"><option>1</option><option selected>2</option><option>3</option><option>5</option><option>10</option></select></label>
+      <button id="netRedraw" class="primary">重新繪製</button>
+      <div class="hint">節點大小＝事件數；連線粗細＝共同事件數。點節點查看此人，點連線列出共同事件。拖動節點可調整布局，滾輪縮放。</div>
+      <div class="side-title">選中</div>
+      <div id="netInfo" class="info"></div>
+    </aside>
+    <div class="content"><div id="netChart" class="chart"></div></div>
+  </section>
+
+  <!-- 地點 -->
+  <section id="view-place" class="view">
+    <aside class="side">
+      <div class="side-title">地點<small id="placeCount"></small></div>
+      <input id="placeSearch" class="input" placeholder="輸入地名">
+      <div id="placeList" class="scroll"></div>
+    </aside>
+    <div class="content"><div id="placeBody" class="scroll"><div class="empty">在左側選擇或搜索一個地點，查看此地先後發生的事件。</div></div></div>
+  </section>
+
+  <!-- 地圖 -->
+  <section id="view-map" class="view">
+    <div class="content map-content">
+      <div class="toolbar mapbar">
+        <button id="mapPlay" class="primary">播放時間</button><button id="mapStop" class="ghost">停止</button>
+        <label>速度 <select id="mapSpeed"><option value="1200">慢</option><option value="600" selected>中</option><option value="250">快</option></select></label>
+        <label><input type="checkbox" id="mapLabel" checked> 顯示地名</label>
+        <button id="mapReset" class="ghost" title="回到全國視圖">全國</button>
+        <span id="mapCaption" class="muted"></span>
+      </div>
+      <div id="mapChart" class="chart"></div>
+      <div id="mapInfo" class="map-info"></div>
+    </div>
+  </section>
+
+  <!-- 卷首文獻 -->
+  <section id="view-front" class="view">
+    <aside class="side">
+      <div class="side-title">卷首文獻 <small class="muted">原文照錄</small></div>
+      <div id="frontList"></div>
+      <div class="hint">卷一之前的五個頁面：世宗御製序、進實錄表、修纂凡例、修纂官員、全書目錄。不是編年記事，未拆為事件，原文逐字保留。</div>
+    </aside>
+    <div class="content"><div id="frontBody" class="scroll"></div></div>
+  </section>
+
+  <!-- 統計 -->
+  <section id="view-stats" class="view">
+    <div class="content"><div id="statsBody" class="scroll"></div></div>
+  </section>
+</main>
+
+<aside id="detail">
+  <div id="detailInner" class="scroll"><div class="empty">點擊任意事件，這裡顯示詳情與發生地點。</div></div>
+</aside>
+
+<script src="vendor/echarts.min.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

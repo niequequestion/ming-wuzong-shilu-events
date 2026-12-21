@@ -1,0 +1,724 @@
+{
+ "juan": 190,
+ "entries": {
+  "WZ190-001": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇帝行止",
+     "subtype": "駐蹕南京",
+     "summary": "皇帝此時駐蹕南京。",
+     "places": [
+      "南京"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-002": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "朝貢外交",
+     "subtype": "女直朝貢",
+     "summary": "建州等衞女直都督同知撒魯都等來朝賀，賜宴並賞綵叚諸物有差。",
+     "places": [
+      "建州"
+     ],
+     "main": [
+      {
+       "name": "撒魯都",
+       "as": "撒魯都",
+       "title": "建州等衞女直都督同知",
+       "action": "朝貢"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "撒魯都",
+     "type": "外族",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "建州等衞女直都督同知，正德十五年閏八月來朝賀"
+    }
+   ],
+   "issues": []
+  },
+  "WZ190-003": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "朝貢外交",
+     "subtype": "占城朝貢",
+     "summary": "占城國遣王叔沙沒底大等朝貢，賜宴並賞綵叚諸物有差。",
+     "places": [
+      "占城"
+     ],
+     "main": [
+      {
+       "name": "沙沒底大",
+       "as": "王叔沙沒底大",
+       "title": "占城國王叔、番使頭目",
+       "action": "朝貢"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "沙沒底大",
+     "type": "外國",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "占城國王叔，充番使頭目，率通事、番稍等來朝貢"
+    }
+   ],
+   "issues": []
+  },
+  "WZ190-004": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "詣孝陵辭",
+     "summary": "上親詣孝陵辭行，告將北還。",
+     "places": [
+      "孝陵"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "謁"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-005": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "軍事",
+     "subtype": "受江西俘",
+     "summary": "上接受江西所獻俘虜。",
+     "places": [
+      "江西"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "受"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-006": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇帝行止",
+     "subtype": "自南京旋蹕",
+     "summary": "上自南京啟程旋蹕北還，是夕自龍江發舟。",
+     "places": [
+      "南京",
+      "龍江"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-007": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "type": "宗室勳戚",
+     "subtype": "承休王薨",
+     "summary": "唐府承休王芝埌薨，輟朝一日，賜祭葬如例，謚榮和。附傳：憲王第五子，成化七年受封，曾革爵，弘治七年復爵。",
+     "places": [],
+     "main": [
+      {
+       "name": "朱芝埌",
+       "as": "芝埌",
+       "title": "唐府承休王",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "憲王",
+       "as": "憲王",
+       "title": "唐府憲王（承休王之父）",
+       "action": "提及"
+      },
+      {
+       "name": "焦氏",
+       "as": "母妃焦氏",
+       "title": "承休王母妃",
+       "action": "提及"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "biography"
+     ],
+     "time_note": "附傳追述：天順己卯生；成化辛卯冊封承休王，甲辰革爵，弘治甲寅復爵，至是薨"
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "朱芝埌",
+     "type": "宗室",
+     "aliases": [
+      "芝埌"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [
+      "天順己卯（天順三年）十月初四日生",
+      "成化辛卯（成化七年）冊封承休王",
+      "甲辰（成化二十年）革爵",
+      "弘治甲寅（弘治七年）復爵",
+      "正德十五年閏八月薨，輟朝一日，賜祭葬如例，謚榮和"
+     ],
+     "note": "唐府承休王，唐憲王第五子，母妃焦氏"
+    },
+    {
+     "name": "憲王",
+     "type": "宗室",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "唐府憲王，承休王芝埌之父，原文僅稱爵號，未載全名"
+    },
+    {
+     "name": "焦氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "唐府承休王芝埌之母妃"
+    }
+   ],
+   "issues": [
+    "附傳僅稱「憲王」，未載全名，照原文爵號登記"
+   ]
+  },
+  "WZ190-008": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "祭旗纛之神",
+     "summary": "上在儀真，命都督李琮祭旗纛之神。",
+     "places": [
+      "儀真"
+     ],
+     "main": [
+      {
+       "name": "李琮",
+       "as": "李琮",
+       "title": "都督",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "遣"
+      },
+      {
+       "name": "旗纛之神",
+       "as": "旗纛之神",
+       "title": "軍中旗纛之神",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-009": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3
+     ],
+     "type": "皇帝行止",
+     "subtype": "漁於江口幸瓜洲",
+     "summary": "上漁於江口，次日至瓜洲，避雨民家，是夜宿望江樓。",
+     "places": [
+      "江口",
+      "瓜洲",
+      "望江樓"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [
+      "flashforward"
+     ],
+     "time_note": "次日（閏八月癸卯）如瓜洲，是夜宿望江樓"
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-010": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3
+     ],
+     "type": "詔令文書",
+     "subtype": "敕賞採木官員",
+     "summary": "詔念營建採木勞費軍民，令侍郎陳雍等賞勞優卹各地方官，仍命雍祭神木山之神，從工部奏。",
+     "places": [
+      "神木山"
+     ],
+     "main": [
+      {
+       "name": "陳雍",
+       "as": "雍",
+       "title": "侍郎",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "神木山之神",
+       "as": "神木山之神",
+       "title": "山川神祇",
+       "action": "受"
+      }
+     ],
+     "institutions": [
+      "工部"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "神木山之神",
+     "type": "其他",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "神木山之神，陳雍奉敕致祭，以答採木靈貺"
+    }
+   ],
+   "issues": []
+  },
+  "WZ190-011": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+     ],
+     "type": "皇帝行止",
+     "subtype": "幸楊一清第",
+     "summary": "上自瓜洲濟江，登金山至鎮江，屢幸致仕大學士楊一清第，問書取書，飲宴分題製詩十章相酬。",
+     "places": [
+      "瓜洲",
+      "金山",
+      "鎮江"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [
+      {
+       "name": "楊一清",
+       "as": "一清",
+       "title": "致仕大學士",
+       "action": "議"
+      }
+     ],
+     "institutions": [],
+     "emperor": true,
+     "flags": [
+      "flashforward"
+     ],
+     "time_note": "明日復幸其第；又明日飲宴賦詩；及駕還，凡五幸焉"
+    },
+    {
+     "sents": [
+      14,
+      15
+     ],
+     "type": "皇帝行止",
+     "subtype": "臨靳貴柩",
+     "summary": "上幸已卒大學士靳貴第，臨其殯柩嗟悼，命隨從番僧誦經薦福，貴家有所獻。",
+     "places": [
+      "鎮江"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "謁"
+      }
+     ],
+     "other": [
+      {
+       "name": "靳貴",
+       "as": "貴",
+       "title": "大學士（已卒）",
+       "action": "卒"
+      }
+     ],
+     "institutions": [],
+     "emperor": true,
+     "flags": [
+      "retrospective"
+     ],
+     "time_note": "靳貴已卒，殯于堂（卒於此前）"
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-012": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "調整飭兵備",
+     "summary": "調江西按察司副使陳槐於湖廣，整飭靖州等處兵備。",
+     "places": [
+      "湖廣",
+      "靖州"
+     ],
+     "main": [
+      {
+       "name": "陳槐",
+       "as": "陳槐",
+       "title": "江西按察司副使",
+       "action": "任"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-013": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "人事任免",
+     "subtype": "乞病歸鄉",
+     "summary": "翰林院編修蔡昂乞還鄉養病，從之。",
+     "places": [],
+     "main": [
+      {
+       "name": "蔡昂",
+       "as": "蔡昂",
+       "title": "翰林院編修",
+       "action": "請"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "翰林院"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-014": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇帝行止",
+     "subtype": "發鎮江",
+     "summary": "上自鎮江啟行北還。",
+     "places": [
+      "鎮江"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-015": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5
+     ],
+     "type": "政務奏議",
+     "subtype": "論上下情不通",
+     "summary": "巡按直隸御史范永鑾言上下之情不通，廷臣建言恐不達御覽，批答多假左右，一日禍作堪虞，不報。",
+     "places": [],
+     "main": [
+      {
+       "name": "范永鑾",
+       "as": "范永鑾",
+       "title": "廵按直隸監察御史",
+       "action": "疏"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "內閣"
+     ],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-016": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇帝行止",
+     "subtype": "再宿望江樓",
+     "summary": "上再宿於望江樓。",
+     "places": [
+      "望江樓"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-017": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "朝貢外交",
+     "subtype": "番僧貢方物",
+     "summary": "長寧安撫司番僧寨首方保等貢方物，賜宴並賞綵叚、絹鈔有差。",
+     "places": [
+      "長寧安撫司"
+     ],
+     "main": [
+      {
+       "name": "方保",
+       "as": "方保",
+       "title": "長寧安撫司番僧寨首",
+       "action": "朝貢"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ190-018": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇帝行止",
+     "subtype": "駐蹕揚州",
+     "summary": "上至揚州，仍寓總督府。",
+     "places": [
+      "揚州",
+      "總督府"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  }
+ }
+}

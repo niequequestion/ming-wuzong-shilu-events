@@ -1,0 +1,1085 @@
+{
+ "juan": 157,
+ "entries": {
+  "WZ157-001": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇帝行止",
+     "subtype": "駐蹕宣府",
+     "summary": "上仍留宣府不還，大學士楊廷和等以次出視郊祀牲儀如常。",
+     "places": [
+      "宣府"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "巡幸"
+      },
+      {
+       "name": "楊廷和",
+       "as": "大學士楊廷和",
+       "title": "大學士",
+       "action": "勘"
+      }
+     ],
+     "other": [],
+     "institutions": [
+      "內閣"
+     ],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      2
+     ],
+     "type": "詔令文書",
+     "subtype": "諭戒九門守門官",
+     "summary": "有旨戒諭京城九門守門官，不得放朝官出城。",
+     "places": [
+      "京師"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "諭"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      3
+     ],
+     "type": "災異祥瑞",
+     "subtype": "曹州天鼓鳴",
+     "summary": "山東曹州天鼓鳴。",
+     "places": [
+      "曹州"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": [
+    "本卷錄文原無分條符號，由程序據句首干支重切；以下抽取備註寫於重切之前，其中「句N」是重切前整卷的句序",
+    "「郊祀生」疑當「郊祀牲」（句1）。",
+    "「給鄭府故陽王妃王民飬瞻米」當為「王氏養贍米」之訛（句4）。",
+    "「江西端州」端州非江西屬地，疑當「瑞州」（句5）。",
+    "李傑附傳「修編」當「修撰」、「副總才」當「副總裁」、「納普府」疑當「納晉府」、「謹誅」當「瑾誅」（句28—41）。",
+    "朱鳴陽等疏「正務之沉帶」「礼節之酒論」「今及又春」諸句疑有訛字（句17）。",
+    "呂獻附傳「地，獻獨發之」句疑有訛、「癸葬」疑有脫誤（句54、57）。",
+    "沁水王附傳「王懿王長子」疑衍「王」字、「母祀李氏」當「母妃李氏」（句59）。",
+    "柳應辰條卒文作「柳應神」當為「柳應辰」、「巴凌」疑當「巴陵」、「副右都御史」疑當「陞右副都御史」（句69—72）。",
+    "劉齊疏「下秉庸之詔」疑有訛（句83）。",
+    "「閘化王」疑當「闡化王」（句87）。",
+    "「祫祭太祖」疑當「祫祭太廟」，姑以太祖為受祭者（句90）。",
+    "歲終會計「綿花」項數字「一十二萬一錢」疑有訛、「稂」當「糧」（句103、108、111）。"
+   ]
+  },
+  "WZ157-002": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "宗室勳戚",
+     "subtype": "給王妃養贍米",
+     "summary": "給鄭府故陽王妃王氏養贍米歲百石。",
+     "places": [],
+     "main": [
+      {
+       "name": "王氏",
+       "as": "王氏",
+       "title": "鄭府故陽王妃",
+       "action": "賞"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "uncertain_text"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      2
+     ],
+     "type": "災異祥瑞",
+     "subtype": "東方赤氣",
+     "summary": "戌刻瑞州東方紅氣一道升上，尋變為白，形如曲尺，中有黑氣與外黑氣如相鬥者，移時乃沒。",
+     "places": [
+      "瑞州",
+      "江西"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person",
+      "uncertain_text"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "王氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "鄭府故陽王妃，給養贍米歲百石；原文作「王民」，當為「王氏」"
+    }
+   ],
+   "issues": []
+  },
+  "WZ157-003": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "災異祥瑞",
+     "subtype": "安邑地震",
+     "summary": "山西安邑縣地震。",
+     "places": [
+      "安邑縣"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      2
+     ],
+     "type": "災異祥瑞",
+     "subtype": "瑞州大雷雹",
+     "summary": "江西瑞州府大雷雹。",
+     "places": [
+      "瑞州府"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ157-004": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9
+     ],
+     "type": "政務奏議",
+     "subtype": "言京畿盜賊請還京",
+     "summary": "楊廷和等言武清、東安、廬溝橋等處盜賊群聚劫掠，京城白日剽殺，由聖駕遠狩居守無人，乞早還京，不報。",
+     "places": [
+      "京師",
+      "武清縣",
+      "東安縣",
+      "廬溝橋",
+      "清河店",
+      "東直門",
+      "太廟"
+     ],
+     "main": [
+      {
+       "name": "楊廷和",
+       "as": "大學士楊廷和",
+       "title": "大學士",
+       "action": "疏"
+      }
+     ],
+     "other": [
+      {
+       "name": "朱厚照",
+       "as": "皇上",
+       "title": "皇帝",
+       "action": "巡幸"
+      },
+      {
+       "name": "劉六",
+       "as": "劉六",
+       "title": "盜賊首領",
+       "action": "提及"
+      },
+      {
+       "name": "楊虎",
+       "as": "楊虎",
+       "title": "盜賊首領",
+       "action": "提及"
+      }
+     ],
+     "institutions": [
+      "內閣"
+     ],
+     "emperor": true,
+     "flags": [
+      "document"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17
+     ],
+     "type": "政務奏議",
+     "subtype": "請車駕還京",
+     "summary": "六科給事中朱鳴陽等言聖駕遠幸經冬將春，民荐飢盜聚，宣府供給戶罄、軍士怨望，乞即日還京圖新政，不報。",
+     "places": [
+      "宣府"
+     ],
+     "main": [
+      {
+       "name": "朱鳴陽",
+       "as": "六科給事中朱鳴陽",
+       "title": "六科給事中",
+       "action": "疏"
+      }
+     ],
+     "other": [
+      {
+       "name": "朱厚照",
+       "as": "皇上",
+       "title": "皇帝",
+       "action": "巡幸"
+      },
+      {
+       "name": "劉六",
+       "as": "刘六",
+       "title": "盜賊首領",
+       "action": "提及"
+      },
+      {
+       "name": "劉七",
+       "as": "刘七",
+       "title": "盜賊首領",
+       "action": "提及"
+      }
+     ],
+     "institutions": [
+      "六科"
+     ],
+     "emperor": true,
+     "flags": [
+      "document"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "劉七",
+     "type": "盜賊",
+     "aliases": [
+      "刘七"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "與劉六並稱的往年劇盜，疏中引為鑒戒"
+    }
+   ],
+   "issues": []
+  },
+  "WZ157-005": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20
+     ],
+     "type": "官員卒附傳",
+     "subtype": "李傑卒",
+     "summary": "致仕禮部尚書李傑卒；附傳載常熟人，成化丙戌進士，歷修撰、祭酒、禮部尚書，忤劉瑾致仕，瑾誅在起用之列，至是卒。",
+     "places": [],
+     "main": [
+      {
+       "name": "李傑",
+       "as": "致仕礼部尚書李傑",
+       "title": "致仕禮部尚書",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "劉瑾",
+       "as": "逆瑾",
+       "title": "宦官",
+       "action": "罰"
+      },
+      {
+       "name": "張昇",
+       "as": "尚書張昇",
+       "title": "禮部尚書",
+       "action": "議"
+      },
+      {
+       "name": "表槏",
+       "as": "鎮國將軍表槏",
+       "title": "鎮國將軍",
+       "action": "提及"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "biography"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      21
+     ],
+     "type": "災異祥瑞",
+     "subtype": "太平府地震",
+     "summary": "廣西太平府地震。",
+     "places": [
+      "太平府"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ157-006": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3
+     ],
+     "type": "皇帝行止",
+     "subtype": "宣府迎春觀戲",
+     "summary": "立春上迎春於宣府，備諸戲劇，令僧與婦女數百共車執圓毬交擊為戲，上觀之大笑以為樂。",
+     "places": [
+      "宣府"
+     ],
+     "main": [
+      {
+       "name": "朱厚照",
+       "as": "上",
+       "title": "皇帝",
+       "action": "其他"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": true,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      4
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "順天府進春",
+     "summary": "是日立春，順天府官於奉天門進春如常儀。",
+     "places": [
+      "奉天門"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [
+      "順天府"
+     ],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "type": "官員卒附傳",
+     "subtype": "呂獻卒",
+     "summary": "南京兵部右侍郎呂獻卒；附傳載新昌人，成化甲辰進士，授刑科給事中，嘗發宦官李廣受賄事，官至南京兵部右侍郎，以老疾致仕，至是卒。",
+     "places": [],
+     "main": [
+      {
+       "name": "呂獻",
+       "as": "南京兵部右侍郎呂獻",
+       "title": "南京兵部右侍郎",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "李廣",
+       "as": "中貴李廣",
+       "title": "宦官",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "biography"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ157-007": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3
+     ],
+     "type": "宗室勳戚",
+     "subtype": "沁水王薨逝",
+     "summary": "瀋府沁水王勛臨薨，輟朝一日，賜祭葬如例，謚榮穆；附傳載懿王長子，成化戊戌生，正德庚午襲封。",
+     "places": [],
+     "main": [
+      {
+       "name": "勛臨",
+       "as": "沁水王勛臨",
+       "title": "瀋府沁水王",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "李氏",
+       "as": "母妃李氏",
+       "title": "沁水王之母",
+       "action": "提及"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "biography"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "勛臨",
+     "type": "宗室",
+     "aliases": [
+      "沁水王"
+     ],
+     "origin": "",
+     "zi": "",
+     "career": [
+      "成化戊戌生",
+      "正德庚午襲封瀋府沁水王"
+     ],
+     "note": "瀋府沁水王，謚榮穆；原文「王懿王長子」疑衍「王」字"
+    },
+    {
+     "name": "李氏",
+     "type": "女性",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "沁水王勛臨之母妃；原文作「母祀李氏」"
+    }
+   ],
+   "issues": []
+  },
+  "WZ157-008": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "type": "政務奏議",
+     "subtype": "請回鑾行大祀",
+     "summary": "楊廷和等言歲暮享太廟、元旦受賀與大祀天地皆朝廷大禮，惟天子得祀天地，今鑾輿出關已五月，乞速回鑾躬行大禮，不報。",
+     "places": [
+      "太廟"
+     ],
+     "main": [
+      {
+       "name": "楊廷和",
+       "as": "大學士楊廷和",
+       "title": "大學士",
+       "action": "疏"
+      }
+     ],
+     "other": [
+      {
+       "name": "朱厚照",
+       "as": "皇上",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "institutions": [
+      "內閣"
+     ],
+     "emperor": true,
+     "flags": [
+      "document"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16
+     ],
+     "type": "官員卒附傳",
+     "subtype": "柳應辰卒",
+     "summary": "致仕右副都御史柳應辰卒，祭葬如例；附傳載巴陵人，成化己丑進士，歷四川兵備副使、山西按察使、廵撫薊州，為劉瑾構下詔獄褫職，瑾誅復職致仕。",
+     "places": [],
+     "main": [
+      {
+       "name": "柳應辰",
+       "as": "柳應神",
+       "title": "致仕右副都御史",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "劉瑾",
+       "as": "逆瑾",
+       "title": "宦官",
+       "action": "罰"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "biography"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [],
+   "issues": []
+  },
+  "WZ157-009": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8
+     ],
+     "type": "政務奏議",
+     "subtype": "請懲誘駕還宮",
+     "summary": "吏科給事中劉齊言陛下誤聽匪人輕出邊境，百五十日不視朝，兩宮遠隔盜賊縱橫，乞即日還宮並明正引誘之人之罪，不報。",
+     "places": [
+      "南海子",
+      "昌平"
+     ],
+     "main": [
+      {
+       "name": "劉齊",
+       "as": "吏科給事中劉齊",
+       "title": "吏科給事中",
+       "action": "疏"
+      }
+     ],
+     "other": [
+      {
+       "name": "朱厚照",
+       "as": "陛下",
+       "title": "皇帝",
+       "action": "巡幸"
+      }
+     ],
+     "institutions": [
+      "六科"
+     ],
+     "emperor": true,
+     "flags": [
+      "document"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "劉齊",
+     "type": "文官",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "吏科給事中，疏請車駕還宮並誅引誘之人"
+    }
+   ],
+   "issues": []
+  },
+  "WZ157-010": {
+   "events": [
+    {
+     "sents": [
+      1,
+      2
+     ],
+     "type": "朝貢外交",
+     "subtype": "朝鮮賀正旦",
+     "summary": "朝鮮國王李懌遣陪臣李継孟等慶賀正旦，貢方物馬匹，賜宴并賞綵叚等物有差。",
+     "places": [
+      "朝鮮"
+     ],
+     "main": [
+      {
+       "name": "李懌",
+       "as": "朝鮮國王李懌",
+       "title": "朝鮮國王",
+       "action": "遣"
+      },
+      {
+       "name": "李継孟",
+       "as": "陪臣李継孟",
+       "title": "朝鮮陪臣",
+       "action": "朝貢"
+      }
+     ],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      3
+     ],
+     "type": "朝貢外交",
+     "subtype": "烏思藏貢物",
+     "summary": "烏思藏輔教王、閘化王及韓胡碉列寺番僧寨首小和尚等各遣人貢方物馬匹，賜宴并賞綵叚等物有差。",
+     "places": [
+      "烏思藏"
+     ],
+     "main": [
+      {
+       "name": "輔教王",
+       "as": "烏思藏輔教王",
+       "title": "烏思藏番王",
+       "action": "遣"
+      },
+      {
+       "name": "閘化王",
+       "as": "閘化王",
+       "title": "烏思藏番王",
+       "action": "遣"
+      }
+     ],
+     "other": [
+      {
+       "name": "領占吒失巴藏",
+       "as": "番僧領占吒失巴藏",
+       "title": "輔教王所遣番僧",
+       "action": "朝貢"
+      },
+      {
+       "name": "端竹劄失",
+       "as": "番僧端竹劄失",
+       "title": "閘化王所遣番僧",
+       "action": "朝貢"
+      },
+      {
+       "name": "小和尚",
+       "as": "番僧寨首小和尚",
+       "title": "韓胡碉列寺番僧寨首",
+       "action": "朝貢"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      4
+     ],
+     "type": "災異祥瑞",
+     "subtype": "荊州雷火焚樓",
+     "summary": "荊州府雷火，焚公安門城樓。",
+     "places": [
+      "荊州府"
+     ],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      5
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "祫祭告廟",
+     "summary": "以歲暮祫祭，遣定國公徐光祚、駙馬都尉游泰告太廟及懿祖皇帝、熙祖皇帝祧廟，如常例。",
+     "places": [
+      "太廟",
+      "祧廟"
+     ],
+     "main": [
+      {
+       "name": "徐光祚",
+       "as": "定國公徐光祚",
+       "title": "定國公",
+       "action": "祭"
+      },
+      {
+       "name": "游泰",
+       "as": "駙馬都尉游泰",
+       "title": "駙馬都尉",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "懿祖皇帝",
+       "as": "懿祖皇帝",
+       "title": "追尊先祖",
+       "action": "受"
+      },
+      {
+       "name": "熙祖皇帝",
+       "as": "熙祖皇帝",
+       "title": "追尊先祖",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "李継孟",
+     "type": "外國",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "朝鮮國王李懌陪臣，慶賀正旦正使"
+    },
+    {
+     "name": "領占吒失巴藏",
+     "type": "僧道",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "烏思藏輔教王所遣入貢番僧"
+    },
+    {
+     "name": "端竹劄失",
+     "type": "僧道",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "烏思藏閘化王所遣入貢番僧"
+    },
+    {
+     "name": "閘化王",
+     "type": "外國",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "烏思藏番王，遣使入貢；「閘化王」疑當「闡化王」"
+    }
+   ],
+   "issues": []
+  },
+  "WZ157-011": {
+   "events": [
+    {
+     "sents": [
+      1
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "祫祭太祖",
+     "summary": "祫祭太祖，會昌侯孫銘代行禮。",
+     "places": [],
+     "main": [
+      {
+       "name": "孫銘",
+       "as": "會昌侯孫銘",
+       "title": "會昌侯",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "太祖",
+       "as": "太祖",
+       "title": "皇帝",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "uncertain_text"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      2
+     ],
+     "type": "皇朝禮儀",
+     "subtype": "正旦祭陵",
+     "summary": "以明日正旦節，遣駙馬都尉馬誠、崔元、林岳分祭長陵、獻陵、景陵、裕陵、茂陵、泰陵，儀賓楊淳祭恭仁康定景皇帝，內官祭恭讓章皇后陵寢。",
+     "places": [
+      "長陵",
+      "獻陵",
+      "景陵",
+      "裕陵",
+      "茂陵",
+      "泰陵",
+      "恭讓章皇后陵寢"
+     ],
+     "main": [
+      {
+       "name": "馬誠",
+       "as": "駙馬都尉馬誠",
+       "title": "駙馬都尉",
+       "action": "祭"
+      },
+      {
+       "name": "崔元",
+       "as": "崔元",
+       "title": "駙馬都尉",
+       "action": "祭"
+      },
+      {
+       "name": "林岳",
+       "as": "林岳",
+       "title": "駙馬都尉",
+       "action": "祭"
+      },
+      {
+       "name": "楊淳",
+       "as": "儀賓楊淳",
+       "title": "儀賓",
+       "action": "祭"
+      }
+     ],
+     "other": [
+      {
+       "name": "景皇帝",
+       "as": "恭仁康定景皇帝",
+       "title": "皇帝",
+       "action": "受"
+      },
+      {
+       "name": "恭讓章皇后",
+       "as": "恭讓章皇后",
+       "title": "皇后",
+       "action": "受"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12
+     ],
+     "type": "官員卒附傳",
+     "subtype": "張賓卒",
+     "summary": "南京光祿寺卿張賓卒，如例與祭葬；附傳載單縣人，成化乙丑進士，官至江西按察使、南京光祿寺卿，以不通餽謝為劉瑾令致仕。",
+     "places": [],
+     "main": [
+      {
+       "name": "張賓",
+       "as": "南京光祿寺卿張賓",
+       "title": "南京光祿寺卿",
+       "action": "卒"
+      }
+     ],
+     "other": [
+      {
+       "name": "劉瑾",
+       "as": "劉瑾",
+       "title": "宦官",
+       "action": "罰"
+      }
+     ],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "biography"
+     ],
+     "time_note": ""
+    },
+    {
+     "sents": [
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23
+     ],
+     "type": "財政經濟",
+     "subtype": "歲終會計",
+     "summary": "歲終會計：天下戶九百三十七萬有奇、口六千二百六十二萬有奇、田四百六十九萬餘頃，並載田賦、課鈔、塩茶、屯田、儹運、減免各數。",
+     "places": [],
+     "main": [],
+     "other": [],
+     "institutions": [],
+     "emperor": false,
+     "flags": [
+      "no_person"
+     ],
+     "time_note": ""
+    }
+   ],
+   "persons_new": [
+    {
+     "name": "太祖",
+     "type": "皇帝",
+     "aliases": [],
+     "origin": "",
+     "zi": "",
+     "career": [],
+     "note": "明太祖高皇帝，歲暮祫祭所祭；原文「祫祭太祖」疑當「祫祭太廟」"
+    }
+   ],
+   "issues": []
+  }
+ }
+}
